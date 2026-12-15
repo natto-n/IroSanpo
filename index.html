@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>いろさんぽ / Iro Sanpo</title>
+<script>
+  // 端末の言語が日本語なら日本語のページ、それ以外は英語のページへ
+  var ja = (navigator.language || "").toLowerCase().indexOf("ja") === 0;
+  location.replace(ja ? "support.html" : "support-en.html");
+</script>
+<meta http-equiv="refresh" content="1; url=support.html">
+</head>
+<body>
+<p><a href="support.html">いろさんぽ サポート（日本語）</a> / <a href="support-en.html">Iro Sanpo Support (English)</a></p>
+</body>
+</html>
